@@ -250,7 +250,7 @@
         write(stressHead(i), '(a,i1,a)' )  'stress(',i, ')'
        enddo
        do i=1,nstatv
-       write(statevHead(i), '(a,i3,a)' )  '  statev(',i, ')'
+       write(statevHead(i), '(a,i1,a)' )  '  statev(',i, ')'
        enddo
        write(2,'(a14,500a20)') timeHead,stranHead,stressHead,statevHead
 
